@@ -484,7 +484,7 @@ Dieser Skill basiert auf:
 
 ## Lizenz
 
-MIT — Nutzung, Modifikation und Weitergabe frei. Keine Garantie.
+Privates Forschungs- und Schulungsprojekt. Für die eigenen Beiträge gilt die [MIT-Lizenz](LICENSE).
 
 ---
 
